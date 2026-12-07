@@ -1,0 +1,1 @@
+Payment integration is mandatory... so all payemnts will be done from this section
